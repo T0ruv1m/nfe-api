@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+certs/
+.certs/
+*.pfx
+*.p12
+*.db
+*.db-wal
+*.db-shm
